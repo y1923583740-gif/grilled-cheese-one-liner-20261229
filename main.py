@@ -20,7 +20,7 @@ OUT_NAME = "entry.txt"
 
 def main():
     # Gate accepts 1..200 characters of UTF-8, one line, no trailing
-    # newline. Check the exact text we are about to write.
+    # newline. Verify the exact text before writing it out.
     assert 1 <= len(LINE) <= 200, "entry line out of range"
     assert "\n" not in LINE and LINE == LINE.strip()
     assert LINE.encode("utf-8").decode("utf-8") == LINE
